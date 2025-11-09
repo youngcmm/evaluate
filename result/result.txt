@@ -1,0 +1,1 @@
+qwen2.5-7b-instruct{'Symptom Onset': 159.0, 'Symptom Persistence': 195, 'Symptom Evolution': 29.853862803862786, 'Prescription Addition': 126.35976004123803, 'Prescription Removal': 83.94454365178022}
